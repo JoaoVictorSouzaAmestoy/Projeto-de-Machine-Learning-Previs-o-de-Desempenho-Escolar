@@ -204,5 +204,5 @@ Projeto desenvolvido durante a graduação em Ciência da Computação como estu
 
 **João Victor Souza Amestoy**
 
-- GitHub: [seu perfil]
-- LinkedIn: [seu perfil]
+- GitHub: [https://github.com/JoaoVictorSouzaAmestoy]
+- LinkedIn: [https://www.linkedin.com/in/jo%C3%A3o-victor-souza-amestoy-013995240/]
