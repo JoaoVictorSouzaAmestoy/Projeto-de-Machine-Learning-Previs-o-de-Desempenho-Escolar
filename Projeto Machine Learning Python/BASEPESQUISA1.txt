@@ -1,0 +1,11 @@
+G1
+G2
+studytime
+failures
+absences
+sex
+age
+paid
+guardian
+avg_G1_G2
+study_absence_ratio
